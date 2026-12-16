@@ -30,8 +30,8 @@ Her ayrıştırılan kayıt (`LogEntry`), kural tabanlı karar motorundan geçer
 
 ## Ekran Görüntüleri
 
-<img width="1920" height="1080" alt="screenshot2" src="https://github.com/user-attachments/assets/a69de503-9025-478b-b198-ea280833a4a5" />
 <img width="1920" height="1080" alt="screenshot1" src="https://github.com/user-attachments/assets/4cd799bf-a513-4e61-8ad4-693c39f04bf7" />
+<img width="1920" height="1080" alt="screenshot2" src="https://github.com/user-attachments/assets/a69de503-9025-478b-b198-ea280833a4a5" />
 
 
 ---
